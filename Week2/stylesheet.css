@@ -1,0 +1,393 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f8f5;
+    color: green;
+    line-height: 1.7;
+}
+
+header{
+    background-color: #103d2b;
+    padding: 20px 7%;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+}
+
+nav {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    letter-spacing: 1px;
+    
+}
+
+.Logo {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+.top{
+    display: flex;
+    gap: 37px;
+    align-items: center;
+    list-style: none;
+}
+
+.top a{
+    text-decoration: none;
+    color: white;
+}
+.top a:hover {
+    color: #86efac;
+}
+
+main{
+    max-width: 1200px;
+    margin: 45px auto;
+    padding: 0 25px;
+}
+#content{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 35px;
+    align-items: center;
+    margin-bottom: 50px;
+}
+.right a{
+    text-decoration: none;
+    color: green;
+}
+#up{
+    color: #14532d;
+    font-size: 37px;
+    font-weight: bold;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+#he , #no , #p , #l{
+    color:#14532d;
+    font-size: 30px;
+    font-weight: bold;
+}
+#ko{
+    font-weight: bold;
+    font-size: 20px;
+}
+
+#content .home{
+    text-align: justify;
+}
+#content .right{
+    border: 1px solid #23834b;
+    border-radius: 10px;
+    border-top: 5px solid #23834b;
+    box-shadow: 0px 5px 20px #23834b;
+    padding: 15px;
+}
+#Course{
+    border: 1px solid #e1ebe3;
+    background-color: #e1ebe3;
+    box-shadow: 1px 5px 20px#23834b;
+    border-radius: 18px;
+    margin-bottom: 40px;
+    padding: 20px;
+}
+#Course .corr1{
+    padding: 20px;
+    color: black;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 4rem;
+}
+#Course .course-card {
+    background-color: #e8f5e9;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+#Course .course-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+#Course .course-card p {
+    text-align: justify;
+    line-height: 1.6;
+}
+#resources{
+    border: 1px solid #e1ebe3;
+    border-radius: 18px;
+    margin-bottom: 40px;
+    padding: 20px;
+    box-shadow: 1px 5px 20px;
+    line-height: 2;
+}
+.media{
+    background-color: white;
+    border: 1px solid #e1ebe3;
+    border-radius: 18px;
+    margin-bottom: 40px;
+    padding: 20px;
+    box-shadow: 1px 5px 20px;
+    line-height: 2;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap:1.5rem;
+}
+.media .vid{
+    border: 1px solid whitesmoke;
+    background-color: #e1ebe3;
+    box-shadow: 10px 10px 10px green;
+    align-content: center;
+    padding: 26px;
+    border-radius: 19px;
+}
+.media .audio{
+    border: 1px solid #e1ebe3;
+    background-color: #e1ebe3;
+    box-shadow: 10px 10px 10px green;
+    align-content: center;
+    padding: 26px;
+    border-radius: 19px;
+
+}
+
+#last{
+    margin-top: 30px;
+    border: 1px solid #e1ebe3;
+    border-radius: 18px;
+    background-color: #e1ebe3;
+    padding: 20px;
+    
+}
+
+
+.foot {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+input,textarea {
+    padding: 13px;
+    border: 1px solid whitesmoke;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #103d2b;
+}
+button{
+    font-size: 20px;
+    color: white;
+    background-color: green;
+    height: 50px;
+    border-radius: 8px;
+    border-color: white;
+}
+
+.site-footer {
+    background-color: #103d2b;
+    color: white;
+    margin-top: 20px;
+    padding: 45px 7% 0;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 35px;
+}
+
+.footer-col h4 {
+    color: #86efac;
+    font-size: 18px;
+    margin-bottom: 14px;
+}
+
+.footer-col p {
+    color: #d1fae5;
+    font-size: 15px;
+}
+
+.footer-col a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-col a:hover {
+    color: #86efac;
+}
+
+.footer-bottom {
+    max-width: 1200px;
+    margin: 35px auto 0;
+    padding: 18px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: center;
+    font-size: 14px;
+    color: #d1fae5;
+}
+
+/* ---------- Base responsive helpers ---------- */
+img, video {
+    max-width: 100%;
+    height: auto;
+}
+
+nav {
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 30px;
+}
+
+.top {
+    flex-wrap: wrap;
+    gap: 8px 37px;
+}
+
+.media > p {
+    grid-column: 1 / -1;
+}
+
+.media video,
+.media audio {
+    width: 100%;
+}
+
+.media .vid,
+.media .audio {
+    min-width: 0;
+}
+
+input, textarea {
+    width: 100%;
+    font-family: inherit;
+}
+
+#up { font-size: clamp(26px, 4vw, 37px); }
+#he, #no, #p, #l { font-size: clamp(22px, 3.5vw, 30px); }
+
+
+/* ---------- Tablet ---------- */
+@media (max-width: 900px) {
+    header { padding: 18px 5%; }
+
+    main {
+        margin: 35px auto;
+        padding: 0 20px;
+    }
+
+    #content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    #Course .corr1 {
+        gap: 2rem;
+        padding: 10px;
+    }
+    .media {
+        grid-template-columns: 1fr;
+    }
+    .site-footer {
+        padding: 40px 5% 0;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+
+    .footer-about {
+        grid-column: 1 / -1;
+    }
+
+}
+
+
+/* ---------- Phone ---------- */
+@media (max-width: 375px) {
+    nav {
+        flex-direction: column;
+        font-size: 17px;
+    }
+
+    .Logo { font-size: 24px; }
+
+    .top {
+        justify-content: center;
+        gap: 6px 22px;
+    }
+
+    main {
+        margin: 25px auto;
+        padding: 0 14px;
+    }
+
+    #content .home,
+    #Course .course-card p {
+        text-align: left;
+    }
+
+    #Course,
+    #resources,
+    .media,
+    #last {
+        padding: 16px;
+        border-radius: 14px;
+        margin-bottom: 30px;
+    }
+
+    #Course .corr1 {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        padding: 10px 0;
+    }
+
+    #Course .course-card { padding: 15px; }
+    #Course .course-card img { height: 170px; }
+
+    .media .vid,
+    .media .audio {
+        padding: 16px;
+        box-shadow: 5px 5px 8px green;
+    }
+
+    button { width: 100%; }
+    .site-footer {
+        padding: 30px 14px 0;
+        text-align: center;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .footer-logo {
+        font-size: 24px;
+    }
+
+}
